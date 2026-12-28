@@ -10,3 +10,9 @@ RES|jax-gpu spmm|4096_10.bin|0.607186|22.66|1701933405
 RES|jax-gpu spmm|8192_0.1.bin|0.051397|20.89|132618456
 RES|jax-gpu spmm|8192_1.bin|0.494767|22.24|1362392125
 RES|jax-gpu spmm|8192_10.bin|4.921173|22.34|13598876938
+RES|jax-gpu-cusparse spmm|4096_0.1.bin|0.002953|45.45|16553260
+RES|jax-gpu-cusparse spmm|4096_1.bin|0.014157|97.18|170333151
+RES|jax-gpu-cusparse spmm|4096_10.bin|0.105625|130.25|1701933915
+RES|jax-gpu-cusparse spmm|8192_0.1.bin|0.018413|58.31|132618457
+RES|jax-gpu-cusparse spmm|8192_1.bin|0.125828|87.47|1362392068
+RES|jax-gpu-cusparse spmm|8192_10.bin|1.140968|96.34|13598884354

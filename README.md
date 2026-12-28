@@ -12,7 +12,8 @@ SpMM is sparse x dense (`n x n`), SpGEMM is sparse x sparse (`A x A`). Columns a
 | cubecl | 57 | 73 | 98 | 63 | 75 | 94 |
 | Rust-CUDA | 55 | 74 | 87 | 63 | 73 | 76 |
 | cuSPARSE (CuPy) | 14 | 23 | 30 | 18 | 22 | 30 |
-| JAX BCSR | 15 | 22 | 23 | 21 | 22 | 22 |
+| JAX BCSR, default | 15 | 22 | 23 | 21 | 22 | 22 |
+| JAX BCSR, cuSPARSE lowering on | 45 | 97 | 130 | 58 | 87 | 96 |
 
 ## SpMM on one CPU core, GFLOP/s
 
@@ -36,7 +37,11 @@ SpMM is sparse x dense (`n x n`), SpGEMM is sparse x sparse (`A x A`). Columns a
 
 - Every row has the same number of nonzeros (random columns), so the load is perfectly balanced. This favours the simple
   hand-written kernels; real matrices with uneven rows would be harder on them.
-- Why cuSPARSE and JAX are slower here has not been investigated. A column-major dense matrix did not change cuSPARSE.
+- JAX does not use cuSPARSE unless `jax_bcoo_cusparse_lowering` is set to `True`. With it on, JAX is faster than the
+  hand-written kernels in three of the six cases, level in one and slower in the two at 0.1% density.
+- The cuSPARSE (CuPy) row is far below JAX on the same vendor library, so it probably understates cuSPARSE. The cause has
+  not been investigated (a column-major dense matrix did not change it). Do not quote it as the speed of cuSPARSE.
+- Why default JAX is slower has not been investigated.
 - The kernels use register blocking and SIMD; they are not claimed to be optimal. There is no hand-written GPU SpGEMM.
 - No sparse routine was found in MAX's kernels, so the Mojo code is written from scratch.
 - Apart from the empty cuSPARSE result, checksums agree across implementations to within `f32` rounding.

@@ -1,8 +1,9 @@
-"""usage: bench.py {cupy|jax-gpu|jax-cpu|scipy} {spmm|spgemm} files... ; spmm = CSR @ dense, spgemm = CSR @ CSR (A @ A)."""
+"""usage: bench.py {cupy|jax-gpu|jax-gpu-cusparse|jax-cpu|scipy} {spmm|spgemm} files... ; spmm = CSR @ dense, spgemm = CSR @ CSR (A @ A)."""
 import sys, time, numpy as np
 lib, op, files = sys.argv[1], sys.argv[2], sys.argv[3:]
 if lib.startswith("jax"):
     import jax; jax.config.update("jax_platforms", "cpu" if lib == "jax-cpu" else "cuda")
+    jax.config.update("jax_bcoo_cusparse_lowering", lib == "jax-gpu-cusparse")  # off by default in JAX
     import jax.numpy as jnp; from jax.experimental import sparse
 if lib == "cupy":
     import cupy as cp, cupyx.scipy.sparse as cps

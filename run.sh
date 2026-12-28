@@ -16,7 +16,7 @@ docker run --rm --gpus all -v "$PWD":/root/p -w /root/p/rust-cuda ghcr.io/rust-g
 (cd mojo && pixi run mojo build spmm_gpu.mojo -o spmm_gpu && pixi run mojo build spmm_cpu.mojo -o spmm_cpu)
 pixi run --manifest-path mojo/pixi.toml "$PWD/mojo/spmm_gpu" $F | tee results/res_mojo_gpu.txt
 
-for lib in cupy jax-gpu; do $PY bench.py $lib spmm $F; done | tee results/res_lib_gpu.txt
+for lib in cupy jax-gpu jax-gpu-cusparse; do $PY bench.py $lib spmm $F; done | tee results/res_lib_gpu.txt
 $PY bench_colmajor.py cupy spmm $F | tee results/res_cupyF.txt
 $PY bench.py cupy spgemm $F | tee results/res_spgemm.txt
 
