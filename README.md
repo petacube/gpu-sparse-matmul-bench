@@ -44,3 +44,7 @@ SpMM is sparse x dense (`n x n`), SpGEMM is sparse x sparse (`A x A`). Columns a
 ## Run
 
 `PY=/path/to/python ./run.sh` (see the header of the script for requirements). Raw output of the published run is in `results/`.
+
+## License
+
+The code here is licensed under Apache 2.0 (`LICENSE`).
