@@ -1,0 +1,20 @@
+[workspace]
+members = ["kernels"]
+resolver = "2"
+
+[package]
+name = "mmbench"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cust = { git = "https://github.com/Rust-GPU/rust-cuda", rev = "3a82c35a7196731fb60eebdac2a40d2b1bf0ba95" }
+
+[build-dependencies]
+cuda_builder = { git = "https://github.com/Rust-GPU/rust-cuda", rev = "3a82c35a7196731fb60eebdac2a40d2b1bf0ba95", features = ["rustc_codegen_nvvm"] }
+
+[profile.dev.build-override]
+opt-level = 3
+
+[profile.release.build-override]
+opt-level = 3

@@ -1,0 +1,10 @@
+[package]
+name = "mmbench-kernels"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cuda_std = { git = "https://github.com/Rust-GPU/rust-cuda", rev = "3a82c35a7196731fb60eebdac2a40d2b1bf0ba95" }
+
+[lib]
+crate-type = ["cdylib", "rlib"]

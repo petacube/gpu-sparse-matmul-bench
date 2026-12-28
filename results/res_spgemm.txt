@@ -1,0 +1,12 @@
+RES|cupy spgemm|4096_0.1.bin|0.000366|0.36|19722|out_nnz=65450
+RES|cupy spgemm|4096_1.bin|0.011369|1.21|2085541|out_nnz=5668871
+RES|cupy spgemm|4096_10.bin|FAIL|OutOfMemoryError: Out of memory allocating 16,539,252,224 bytes (allocated so far: 210,849,280 bytes).
+RES|cupy spgemm|8192_0.1.bin|0.000687|1.53|158045|out_nnz=522476
+RES|cupy spgemm|8192_1.bin|0.097769|1.13|16677478|out_nnz=37696100
+RES|cupy spgemm|8192_10.bin|0.003629|3028.21|0|out_nnz=0
+RES|scipy spgemm|4096_0.1.bin|0.000520|0.25|19722|out_nnz=65450
+RES|scipy spgemm|4096_1.bin|0.053166|0.26|2085541|out_nnz=5668871
+RES|scipy spgemm|4096_10.bin|1.651058|0.83|208197013|out_nnz=16777216
+RES|scipy spgemm|8192_0.1.bin|0.003478|0.30|158045|out_nnz=522476
+RES|scipy spgemm|8192_1.bin|0.574558|0.19|16677478|out_nnz=37696100
+RES|scipy spgemm|8192_10.bin|13.722305|0.80|1661413204|out_nnz=67108864

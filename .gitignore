@@ -1,0 +1,8 @@
+target/
+.pixi/
+__pycache__/
+venv/
+data/
+cpu/spmm
+mojo/spmm_cpu
+mojo/spmm_gpu
