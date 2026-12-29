@@ -1,12 +1,40 @@
-RES|cupy spgemm|4096_0.1.bin|0.000392|0.34|20304|out_nnz=66816
-RES|cupy spgemm|4096_1.bin|0.010422|1.35|2117717|out_nnz=5426582
-RES|cupy spgemm|4096_10.bin|FAIL|OutOfMemoryError: Out of memory allocating 16,859,133,440 bytes (allocated so far: 212,001,792 bytes).
-RES|cupy spgemm|8192_0.1.bin|0.000708|1.49|159348|out_nnz=525399
-RES|cupy spgemm|8192_1.bin|0.085443|1.29|16707884|out_nnz=34201964
-RES|cupy spgemm|8192_10.bin|0.003669|3003.92|0|out_nnz=0
-RES|scipy spgemm|4096_0.1.bin|0.000932|0.14|20304|out_nnz=66816
-RES|scipy spgemm|4096_1.bin|0.067362|0.21|2117717|out_nnz=5426582
-RES|scipy spgemm|4096_10.bin|1.904463|0.74|212302300|out_nnz=16616544
-RES|scipy spgemm|8192_0.1.bin|0.004657|0.23|159348|out_nnz=525399
-RES|scipy spgemm|8192_1.bin|0.602456|0.18|16707884|out_nnz=34201964
-RES|scipy spgemm|8192_10.bin|14.505918|0.76|1666972182|out_nnz=66765561
+RES|cupy spgemm|2048_0.1.bin|0.000378|0.04|2553|out_nnz=8452
+RES|cupy spgemm|2048_0.3.bin|0.000432|0.36|23249|out_nnz=76068
+RES|cupy spgemm|2048_1.bin|0.002094|0.81|260018|out_nnz=751090
+RES|cupy spgemm|2048_10.bin|0.112710|1.59|27123541|out_nnz=4112563
+RES|cupy spgemm|2048_3.bin|0.009386|1.69|2399834|out_nnz=3131624
+RES|cupy spgemm|4096_0.1.bin|0.000444|0.30|20304|out_nnz=66816
+RES|cupy spgemm|4096_0.3.bin|0.001188|1.01|180681|out_nnz=585194
+RES|cupy spgemm|4096_1.bin|0.010604|1.32|2117717|out_nnz=5426582
+RES|cupy spgemm|4096_10.bin|FAIL|OutOfMemoryError: Out of memory allocating 16,859,133,440 bytes (allocated so far: 2,188,366,848 bytes).
+RES|cupy spgemm|4096_3.bin|0.089179|1.42|19133251|out_nnz=14595809
+RES|cupy spgemm|6144_0.1.bin|0.000558|0.80|66791|out_nnz=221794
+RES|cupy spgemm|6144_0.3.bin|0.004377|0.91|603759|out_nnz=1927390
+RES|cupy spgemm|6144_1.bin|0.033137|1.38|6965919|out_nnz=15913150
+RES|cupy spgemm|6144_10.bin|0.002245|2068.67|0|out_nnz=0
+RES|cupy spgemm|6144_3.bin|FAIL|OutOfMemoryError: Out of memory allocating 5,008,173,056 bytes (allocated so far: 36,967,936 bytes).
+RES|cupy spgemm|8192_0.1.bin|0.000761|1.39|159348|out_nnz=525399
+RES|cupy spgemm|8192_0.3.bin|0.011129|0.92|1541525|out_nnz=4883772
+RES|cupy spgemm|8192_1.bin|0.085951|1.28|16707884|out_nnz=34201964
+RES|cupy spgemm|8192_10.bin|0.003787|2910.11|0|out_nnz=0
+RES|cupy spgemm|8192_3.bin|FAIL|OutOfMemoryError: Out of memory allocating 11,944,999,424 bytes (allocated so far: 160,222,208 bytes).
+RES|scipy spgemm|2048_0.1.bin|0.000221|0.08|2553|out_nnz=8452
+RES|scipy spgemm|2048_0.3.bin|0.000886|0.17|23249|out_nnz=76068
+RES|scipy spgemm|2048_1.bin|0.009090|0.19|260018|out_nnz=751090
+RES|scipy spgemm|2048_10.bin|0.354337|0.51|27123541|out_nnz=4112563
+RES|scipy spgemm|2048_3.bin|0.089947|0.18|2399834|out_nnz=3131624
+RES|scipy spgemm|4096_0.1.bin|0.001101|0.12|20304|out_nnz=66816
+RES|scipy spgemm|4096_0.3.bin|0.006168|0.19|180681|out_nnz=585194
+RES|scipy spgemm|4096_1.bin|0.090410|0.16|2117717|out_nnz=5426582
+RES|scipy spgemm|4096_10.bin|2.500147|0.56|212302300|out_nnz=16616544
+RES|scipy spgemm|4096_3.bin|0.561882|0.22|19133251|out_nnz=14595809
+RES|scipy spgemm|6144_0.1.bin|0.003333|0.13|66791|out_nnz=221794
+RES|scipy spgemm|6144_0.3.bin|0.025713|0.16|603759|out_nnz=1927390
+RES|scipy spgemm|6144_1.bin|0.388689|0.12|6965919|out_nnz=15913150
+RES|scipy spgemm|6144_10.bin|8.018926|0.58|702673113|out_nnz=37512885
+RES|scipy spgemm|6144_3.bin|1.354315|0.31|63135351|out_nnz=34308024
+RES|scipy spgemm|8192_0.1.bin|0.008258|0.13|159348|out_nnz=525399
+RES|scipy spgemm|8192_0.3.bin|0.052092|0.20|1541525|out_nnz=4883772
+RES|scipy spgemm|8192_1.bin|0.749212|0.15|16707884|out_nnz=34201964
+RES|scipy spgemm|8192_10.bin|19.844106|0.56|1666972182|out_nnz=66765561
+RES|scipy spgemm|8192_3.bin|3.213904|0.31|150529724|out_nnz=62603807

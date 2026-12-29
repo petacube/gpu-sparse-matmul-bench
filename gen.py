@@ -2,8 +2,8 @@
 File: u32 n, u32 nnz, u32 indptr[n+1], u32 col[nnz], f32 val[nnz]."""
 import sys, numpy as np
 out = sys.argv[1]
-for n in (4096, 8192):
-    for tag, d in (("0.1", 0.001), ("1", 0.01), ("10", 0.1)):
+for n in (2048, 4096, 6144, 8192):
+    for tag, d in (("0.1", 0.001), ("0.3", 0.003), ("1", 0.01), ("3", 0.03), ("10", 0.1)):
         rng = np.random.default_rng(1)
         counts = rng.integers(0, 2 * max(1, round(n * d)) + 1, n)
         col = np.concatenate([np.sort(rng.choice(n, c, replace=False)) for c in counts]).astype(np.uint32)

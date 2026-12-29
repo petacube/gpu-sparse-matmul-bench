@@ -2,3 +2,4 @@ numpy==2.5.5
 scipy==1.18.1
 cupy-cuda12x==14.3.0
 jax[cuda12]==0.12.2
+matplotlib
